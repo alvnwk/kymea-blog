@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyméa : une bouteille à la mer, dans votre poche</title>
+<meta name="description" content="Kyméa est une application où les mots prennent leur temps : une bouteille à la mer, une crique pour vos amis et un oiseau messager.">
+<meta property="og:title" content="Kyméa : les mots qui prennent leur temps">
+<meta property="og:description" content="Écrivez, lancez, patientez. La mer s'occupe du reste.">
+<meta property="og:image" content="https://blog.kymea.app/img/ile.jpg">
+<meta name="theme-color" content="#0a1f78">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="brand" href="./"><img src="img/icon-192.png" alt="">Kyméa</a>
+  <a class="btn" href="https://kymea.app">Ouvrir Kyméa</a>
+</div></header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Les mots qui <span>prennent leur temps.</span></h1>
+      <p>Kyméa est une bouteille à la mer dans votre poche. Écrivez, lancez, patientez : la mer s'occupe du reste, au rythme de ses vraies vagues.</p>
+      <a class="btn" href="https://kymea.app">Ouvrir Kyméa</a>
+    </div>
+    <div class="phone"><img src="img/ile.jpg" alt="L'écran « Ton île » : un phare, une cabane, un établi et une bouteille sur la plage" width="556" height="1204"></div>
+  </div>
+  <svg class="waves" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 40q75-32 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0v30H0z"/></svg>
+</div>
+
+<section>
+  <div class="wrap">
+    <span class="kicker">Comment ça marche</span>
+    <h2>Trois gestes, et de la patience.</h2>
+    <div class="cards">
+      <div class="card"><b>01</b><h3>Écrire</h3><p>Quelques lignes sur une feuille de papier, roulée puis glissée dans le verre.</p></div>
+      <div class="card"><b>02</b><h3>Lancer</h3><p>Vous prenez la bouteille du doigt et vous la jetez à l'eau, de votre propre geste.</p></div>
+      <div class="card"><b>03</b><h3>Attendre</h3><p>Elle met des heures, parfois des jours. Vous voyez son chemin, jamais son heure d'arrivée.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="shots">
+  <div class="wrap">
+    <span class="kicker">Dans l'application</span>
+    <h2>Une île rien qu'à vous.</h2>
+    <div class="cards">
+      <figure><div class="phone"><img src="img/mer.jpg" alt="La plage et le bouton « Envoyer une bouteille à la mer »" width="556" height="1204" loading="lazy"></div><figcaption><h3>La mer</h3><p>Une plage qui suit l'heure et la météo, et des bouteilles qui s'échouent.</p></figcaption></figure>
+      <figure><div class="phone"><img src="img/phare.jpg" alt="Du haut du phare : la carte de la côte et le trajet des bouteilles" width="556" height="1204" loading="lazy"></div><figcaption><h3>Le phare</h3><p>La vraie côte la plus proche de chez vous, et vos bouteilles qui dérivent.</p></figcaption></figure>
+      <figure><div class="phone"><img src="img/ile.jpg" alt="L'île, avec l'oiseau posé sur son perchoir" width="556" height="1204" loading="lazy"></div><figcaption><h3>Votre oiseau</h3><p>Plus pressé que la mer : il porte un mot en une dizaine de minutes, puis se repose.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kicker">Et aussi</span>
+    <h2>Fait pour durer, pas pour défiler.</h2>
+    <div class="cards">
+      <div class="card"><h3>La crique</h3><p>Un coin d'eau réservé à vos amis : eux seuls peuvent lire ce que vous y lancez.</p></div>
+      <div class="card"><h3>L'établi</h3><p>Brisez une bouteille lue pour récupérer son verre, et fabriquez la suivante.</p></div>
+      <div class="card"><h3>Le journal</h3><p>Les mots gardés, datés, que l'on feuillette du doigt.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="try">
+  <div class="wrap">
+    <span class="kicker">Essayez</span>
+    <h2>Lancez un mot.</h2>
+    <div class="box" id="box">
+      <svg class="bottle" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 18q0-8 10-8h52q10 0 16 9h16v22H86q-6 9-16 9H18q-10 0-10-8z" fill="#cdeee8" fill-opacity=".85" stroke="#fff" stroke-width="3"/><rect x="102" y="21" width="12" height="18" rx="3" fill="#b9835a"/><rect x="24" y="20" width="44" height="20" rx="4" fill="#fbf0da"/><rect x="42" y="20" width="8" height="20" fill="#e0533f"/></svg>
+    </div>
+    <form id="throw"><input id="word" maxlength="60" placeholder="Votre mot" aria-label="Votre mot"><button class="btn">Lancer</button></form>
+    <small id="after" role="status">Une démonstration : rien n'est envoyé ni gardé.</small>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Une bouteille vous attend.</h2>
+    <p>Kyméa est en version de test. Elle s'ouvre dans le navigateur du téléphone et s'ajoute à l'écran d'accueil.</p>
+    <a class="btn" href="https://kymea.app">Ouvrir Kyméa</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>Kyméa, un projet <a href="https://novacorporate.eu">Nova Corporate</a></span>
+  <a href="confidentialite.html">Confidentialité</a>
+</div></footer>
+
+<script>
+const box = document.getElementById('box'), after = document.getElementById('after');
+document.getElementById('throw').addEventListener('submit', e => {
+  e.preventDefault();
+  if (box.classList.contains('gone')) return;
+  box.classList.add('gone'); after.textContent = 'Elle vogue…';
+  setTimeout(() => after.textContent = "Dans l'application, elle mettrait des heures. Ici, elle revient.", 3300);
+  setTimeout(() => { box.classList.remove('gone'); document.getElementById('word').value = ''; }, 6200);
+});
+</script>
+</body>
+</html>
