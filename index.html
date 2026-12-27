@@ -28,7 +28,7 @@
       <p>Kyméa est une bouteille à la mer dans votre poche. Écrivez, lancez, patientez : la mer s'occupe du reste, au rythme de ses vraies vagues.</p>
       <a class="btn" href="https://kymea.app">Ouvrir Kyméa</a>
     </div>
-    <div class="phone"><img src="img/ile.jpg" alt="L'écran « Ton île » : un phare, une cabane, un établi et une bouteille sur la plage" width="556" height="1204"></div>
+    <div class="phone live" id="live"><img src="img/ile.jpg" alt="L'écran « Ton île » : un phare, une cabane, un établi et une bouteille sur la plage" width="556" height="1204"><iframe id="demo" title="Démonstration animée de Kyméa" tabindex="-1" aria-hidden="true" width="375" height="812"></iframe></div>
   </div>
   <svg class="waves" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 40q75-32 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0v30H0z"/></svg>
 </div>
@@ -96,6 +96,14 @@
 </div></footer>
 
 <script>
+// dans le téléphone du haut, la vraie application fait sa visite ; l'image reste si elle ne répond pas
+const live = document.getElementById('live'), demo = document.getElementById('demo');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const fit = () => demo.style.transform = `scale(${live.clientWidth / 375})`;
+  addEventListener('resize', fit); fit();
+  addEventListener('message', e => { if (e.source === demo.contentWindow && e.data === 'kymea-demo') demo.classList.add('on'); });
+  demo.src = location.hostname === 'localhost' ? 'http://localhost:8799/?demo' : 'https://kymea.app/?demo';
+}
 const box = document.getElementById('box'), after = document.getElementById('after');
 document.getElementById('throw').addEventListener('submit', e => {
   e.preventDefault();

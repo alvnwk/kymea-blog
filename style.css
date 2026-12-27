@@ -22,6 +22,9 @@ header .btn { padding: 8px 18px; font-size: 15px; box-shadow: none; }
 .phone { width: min(280px, 74vw); margin: 0 auto; border: 9px solid #0b1440; border-radius: 40px; overflow: hidden; box-shadow: 0 30px 60px rgba(10,31,120,.45); background: #0b1440; }
 .hero .phone { animation: float 6s ease-in-out infinite; }
 @keyframes float { 50% { translate: 0 -12px; } }
+.live { position: relative; }
+.live iframe { position: absolute; left: 0; top: 0; width: 375px; height: 812px; border: 0; transform-origin: 0 0; pointer-events: none; opacity: 0; transition: opacity .6s; }
+.live iframe.on { opacity: 1; }
 .waves { position: absolute; left: 0; bottom: -1px; width: 200%; height: 70px; animation: roll 11s linear infinite; }
 @keyframes roll { to { translate: -50% 0; } }
 
